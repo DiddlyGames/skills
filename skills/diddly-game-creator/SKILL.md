@@ -1,0 +1,46 @@
+---
+name: diddly-game-creator
+description: Build, port, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading and local QA.
+---
+
+# Make a Diddly game
+
+Build and test the first round without an account or MCP connection. If the user is choosing a host, explain the SDK adaptation and review requirements before writing a port.
+
+## Choose the target
+
+- **Existing game.** Find the ID, source, build, runtime pin, saves and tests. Preserve a playable baseline. Edit the source and regenerate outputs. Preserve the game ID for an update and avoid migrating the runtime unless needed.
+- **Port.** Keep the original intact. Identify the action, outcome and retry. Separate simulation from rendering, input, persistence and networking. Replace browser APIs with SDK equivalents. Flag any server dependency that would change the rules if removed.
+- **New game.** Describe one choice that leads to two visibly different outcomes. Prototype it with the real input. Compare the closest [examples](https://diddly.com/kit/EXAMPLES.md) for legibility, feedback and restart speed. Make original art, levels and rules.
+
+## Set up the project
+
+Read the [live manifest](https://diddly.com/kit/index.json), [SDK contract](https://diddly.com/kit/CONTRACT.md) and [agent playbook](https://diddly.com/kit/AGENT.md). Use the newest supported runtime for a new game. Verify Node.js 22 or newer. In a new project directory install the kit if needed. Keep the release in a separate subfolder such as my-game.
+
+```sh
+npm init -y
+npm install https://diddly.com/kit/diddly-kit.tgz
+npx playwright install chromium
+```
+
+For an existing project use its package manager and skip initialization. Check the installed kit and QA versions against the manifest before diagnosing version-specific failures.
+
+## Build one complete loop
+
+1. Put a title, one to three supported genres (main one first), kind and runtime in `spec.json`. Pick a stable game ID. For a full game use arcade with `full: true` in the spec and configure the full controls in the SDK.
+2. Call `GT.game` once in `game.js`. Implement setup, update, draw and autopilot per the contract. Use seeded `GT.rand()` and simulation time. Keep drawing free of state changes. Avoid network, DOM, external imports, browser storage and wall-clock timers.
+3. Show the goal, one input and the result in the demo using the actual rules. Make the title readable on the first frame and avoid duplicating the SDK title. Keep demo progress out of saves. The start tap belongs to the host.
+4. Make a mistake recoverable or easy to understand. Let the autopilot use ordinary controls. Use the [mode and input guide](references/play.md) for puzzles, turns, full games and save upgrades.
+5. Use [asset and performance checks](references/media.md) for loading, 3D, audio and slower phones. Keep the content suitable for all ages and check the [content rules](https://diddly.com/content). Only use material cleared for this project.
+
+## Verify
+
+```sh
+npx diddly-qa ./my-game
+```
+
+Check the command result and warnings. Inspect the first prompt, play and ending. For machine-readable evidence run `npx diddly-qa ./my-game --json --shots ./qa-shots` and check both the top-level pass and the QA result. Record release and runtime. Fix issues and repeat after changes.
+
+Play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
+
+Return the playable location or launch instructions, what changed, QA evidence and any gaps. Stop before uploading unless the user requests it. For an authorized upload follow the [submission guide](https://diddly.com/kit/SUBMITTING.md). Only the signed-in creator can submit a private draft.

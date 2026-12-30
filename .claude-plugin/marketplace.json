@@ -1,0 +1,14 @@
+{
+  "name": "diddly-games",
+  "owner": {
+    "name": "Diddly"
+  },
+  "plugins": [
+    {
+      "name": "diddly",
+      "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent.",
+      "source": "./"
+    }
+  ],
+  "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent."
+}

@@ -1,0 +1,37 @@
+---
+name: diddly-publish
+description: Prepare a Diddly release, connect a creator’s coding agent, upload an authorized private draft or check a submission. Use for an existing Diddly project, MCP setup, upload limits, review feedback or a live version update.
+---
+
+# From a tested game to a private draft
+
+Find out which result the user wants. A local check, connecting an app, uploading a draft and choosing to submit it are separate actions. Stop at the requested stage.
+
+## Prepare without an account
+
+Check the [kit manifest](https://diddly.com/kit/index.json) and [submission guide](https://diddly.com/kit/SUBMITTING.md). Verify runtime support, title, genres, ID and intended creator. Preserve the same ID for updates. Inspect the actual release inputs, including game.js, spec.json and any b/, line/ or files/ assets. Exclude private notes, source projects, credentials and unrelated files. Confirm rights and the [content rules](https://diddly.com/content).
+
+Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. Record the runtime, release identifier, warnings and test result. Check the first playable frame, score, retry and saved progress. If files change, run the gate again.
+
+## Connect when ready
+
+- [Request creator access](https://diddly.com/account#creator) with a passkey and confirmed email. Access requests are reviewed. Building and testing can continue meanwhile.
+- An approved creator can add the HTTP MCP server `https://diddly.com/mcp`. Use the matching command below only if asked to configure that client. Inspect its existing Diddly entry first. Preserve other settings. The creator completes sign-in and consent in their own browser.
+- A connected client can read the guide with `get_creator_guide`. The kit still needs a terminal with Node.js 22 or newer to upload the files. A chat-only client can explain the steps or hand off to a coding agent.
+
+| Client | Add the server | If sign-in is needed |
+| --- | --- | --- |
+| Claude Code | `claude mcp add --transport http diddly https://diddly.com/mcp` | Open `/mcp` and select Diddly |
+| Codex | `codex mcp add diddly --url https://diddly.com/mcp` | Run `codex mcp login diddly` |
+| Antigravity CLI | `agy mcp add --type http diddly https://diddly.com/mcp` | Open `/mcp`, select diddly and authenticate |
+| Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use `/mcp auth diddly` |
+
+If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
+
+## Upload only the authorized version
+
+1. Recheck the exact game ID, account, release files and any open draft. An upload to an existing game can replace a draft. Confirm the intended replacement when unclear.
+2. Prefer the connected server’s `start_upload` tool for a one-game grant. Identify the actual game-making model and client. Use the installed kit to upload the approved folder. A creator token configured privately by the user is an alternative. Keep credentials in a protected process environment, out of displayed commands, transcripts, logs and files.
+3. Give the creator the private status URL and actual state. A static check runs at upload. If it fails, fix the reported rule before another upload. After a timeout inspect submission status before retrying. A grant cannot be reused for another submission.
+4. Only the signed-in creator can play and submit their draft. The service checks gameplay and content after submission. Human review is the normal creator path. Follow the returned next step, including any request for changes. Do not promise a release time.
+5. Verify publication before presenting a public game link. Use the returned share code. An existing live game can still show its old version while an update waits.

@@ -1,0 +1,75 @@
+# Diddly game skills
+
+Make a phone-friendly browser game with a coding agent. Start from an idea, bring an existing project, or work on a single problem like sluggish steering. The design skills work with any engine. The Diddly guides take you from local play to a private draft.
+
+[Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
+
+## Get started
+
+In your project, run this with the [Skills CLI](https://skills.sh/docs/cli). Pick your agent when prompted.
+
+```sh
+npx skills add DiddlyGames/skills -p --skill game-hosting diddly-game-creator diddly-publish
+```
+
+Start a fresh chat in the project and try this prompt.
+
+> Make a Diddly game where I hold to charge a jump between drifting boats. Show me the landing spot. Give me a fast retry, run local QA and tell me how to play. Keep it local.
+
+You can build without a Diddly account. Local QA needs Node.js 22 or newer, the kit and Chromium. Installation adds guidance only. It does not connect an account, start a server or upload a project.
+
+## Pick a skill
+
+Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for all ten.
+
+| Skill | Try asking |
+| --- | --- |
+| [game-hosting](skills/game-hosting/SKILL.md) | Where can I share a tiny browser game and get feedback from players? |
+| [diddly-game-creator](skills/diddly-game-creator/SKILL.md) | Port this game to touch controls in a separate folder. Keep my original playable. |
+| [diddly-publish](skills/diddly-publish/SKILL.md) | What do I need for a private draft? Check my release folder first. |
+| [game-design](skills/game-design/SKILL.md) | Make my delivery game interesting with one choice and two outcomes. |
+| [game-feel](skills/game-feel/SKILL.md) | Find out why my boat slides past the dock after I let go. |
+| [game-playtesting](skills/game-playtesting/SKILL.md) | How can I tell whether new players understand the first move? |
+| [game-balance](skills/game-balance/SKILL.md) | Why does everyone choose the same upgrade? Show the tradeoff with numbers. |
+| [puzzle-design](skills/puzzle-design/SKILL.md) | Check this route puzzle for shortcuts and give me three gentle hints. |
+| [play-motivation](skills/play-motivation/SKILL.md) | What might someone try on a second throw if there were no points? |
+| [solitaire-design](skills/solitaire-design/SKILL.md) | Give me a small winnable deal and test undo after a bad move. |
+
+The design guides include original exercises and reading links. Explore Dudeney’s route puzzles, Groos’s observations of play and Lady Cadogan’s card rules alongside modern writing on game design, feel, balance and playtesting.
+
+## Other ways to install
+
+Choose one route to avoid duplicate skills. These commands install the whole collection through each client's own plugin or extension system. Review the source and prompts before installing.
+
+**Claude Code** — in a session, run these commands in order.
+
+```text
+/plugin marketplace add DiddlyGames/skills
+/plugin install diddly@diddly-games
+```
+
+**Codex** — in a terminal with the Codex CLI.
+
+```sh
+codex plugin marketplace add DiddlyGames/skills
+codex plugin add diddly@diddly-games
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/DiddlyGames/skills
+```
+
+**Antigravity CLI** — install from a local checkout.
+
+```sh
+git clone https://github.com/DiddlyGames/skills.git diddly-skills
+agy plugin install ./diddly-skills
+```
+
+## Where can I host my game?
+
+[Diddly](https://diddly.com/create) is for short games people can play in a browser feed, rate and share by link. Games run with the Diddly SDK and must work without network access. For an unchanged HTML export, use a static host or a portal that accepts your build. Ask for a local fit check if you are considering a port.
+
+When you want to upload, [request creator access](https://diddly.com/account#creator). You need a passkey, a confirmed email and approval. Follow [the connection guide](skills/diddly-publish/SKILL.md) to authorize your agent in your browser. Uploading needs a terminal with the kit. Keep credentials out of chat. Play your private draft and decide whether to submit it for review.
