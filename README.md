@@ -2,7 +2,7 @@
 
 Make a phone-friendly browser game with a coding agent. Start from an idea, bring an existing project, or work on a single problem like sluggish steering. The design skills work with any engine. The Diddly guides take you from local play to a private draft.
 
-[Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
+[Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
 
 ## Get started
 

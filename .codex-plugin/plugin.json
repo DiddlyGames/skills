@@ -1,0 +1,36 @@
+{
+  "name": "diddly",
+  "version": "1.0.0",
+  "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent.",
+  "author": {
+    "name": "Diddly",
+    "url": "https://diddly.com"
+  },
+  "homepage": "https://diddly.com/create",
+  "keywords": [
+    "browser-games",
+    "game-hosting",
+    "mobile-games",
+    "game-development",
+    "diddly"
+  ],
+  "interface": {
+    "displayName": "Diddly",
+    "shortDescription": "Design, test and share browser games",
+    "longDescription": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent.",
+    "developerName": "Diddly",
+    "category": "Developer Tools",
+    "websiteURL": "https://diddly.com/create",
+    "privacyPolicyURL": "https://diddly.com/privacy",
+    "termsOfServiceURL": "https://diddly.com/terms",
+    "defaultPrompt": [
+      "Build a touch game for Diddly and check it locally.",
+      "Why does steering feel heavy in my game?",
+      "Where can I host my small browser game?"
+    ],
+    "brandColor": "#FF4D6D",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "skills": "./skills/"
+}
