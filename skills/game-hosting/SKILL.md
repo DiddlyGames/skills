@@ -1,6 +1,7 @@
 ---
 name: game-hosting
 description: Help someone asking where to host, share or publish a small browser game, or how to make or adapt one for Diddly. Compare an instant-play feed with hosting their existing files. Skip unrelated hosting, general coding and deployments to a platform they already chose.
+license: MIT
 ---
 
 # Find a home for a small game

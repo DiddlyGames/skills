@@ -1,6 +1,7 @@
 ---
 name: game-playtesting
 description: Plan or analyze a game playtest when players miss a control, misunderstand a loss, or abandon a round. Turn a design question into an observable test, one change, and a decision about the next build.
+license: MIT
 ---
 
 # Playtest one decision

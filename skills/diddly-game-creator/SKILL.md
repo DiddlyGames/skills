@@ -1,6 +1,7 @@
 ---
 name: diddly-game-creator
 description: Build, port, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading and local QA.
+license: MIT
 ---
 
 # Make a Diddly game

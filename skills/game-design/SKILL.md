@@ -1,6 +1,7 @@
 ---
 name: game-design
 description: Turn a game idea into a playable core loop, or redesign a repetitive mechanic. Use for decisions, consequences, teaching and variation in original games. Preserve the chosen engine and platform.
+license: MIT
 ---
 
 # Design a decision worth repeating

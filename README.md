@@ -55,10 +55,11 @@ codex plugin marketplace add DiddlyGames/skills
 codex plugin add diddly@diddly-games
 ```
 
-**Gemini CLI**
+**Gemini CLI** — install from a local checkout.
 
 ```sh
-gemini extensions install https://github.com/DiddlyGames/skills
+git clone https://github.com/DiddlyGames/skills.git diddly-skills
+gemini extensions install ./diddly-skills
 ```
 
 **Antigravity CLI** — install from a local checkout.
@@ -73,3 +74,7 @@ agy plugin install ./diddly-skills
 [Diddly](https://diddly.com/create) is for short games people can play in a browser feed, rate and share by link. Games run with the Diddly SDK and must work without network access. For an unchanged HTML export, use a static host or a portal that accepts your build. Ask for a local fit check if you are considering a port.
 
 When you want to upload, [request creator access](https://diddly.com/account#creator). You need a passkey, a confirmed email and approval. Follow [the connection guide](skills/diddly-publish/SKILL.md) to authorize your agent in your browser. Uploading needs a terminal with the kit. Keep credentials out of chat. Play your private draft and decide whether to submit it for review.
+
+## License
+
+The original skill text and examples in this repository are available under the [MIT License](LICENSE). Diddly branding, names, logos and icons (including `assets/icon.png`) are excluded. Third-party works, including books and linked materials, remain subject to their own terms.

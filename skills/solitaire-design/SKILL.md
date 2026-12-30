@@ -1,6 +1,7 @@
 ---
 name: solitaire-design
 description: Design, implement or test a single-player patience card game. Use for tableau movement, foundations, stock and waste, redeals, solvable deals, undo, and fair hints. Includes a small branching puzzle and rule comparisons from Lady Cadogan.
+license: MIT
 ---
 
 # Design a solitaire game

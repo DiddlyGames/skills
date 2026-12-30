@@ -1,6 +1,7 @@
 ---
 name: game-feel
 description: Tune how movement, input and feedback feel in a playable game. Use for sluggish taps, floaty steering, overshoot, weak impacts or unclear hit confirmation. Covers touch, keyboard, timing, camera motion and accessible feedback.
+license: MIT
 ---
 
 # Tune game feel

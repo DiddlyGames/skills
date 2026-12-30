@@ -1,6 +1,7 @@
 ---
 name: diddly-publish
 description: Prepare a Diddly release, connect a creator’s coding agent, upload an authorized private draft or check a submission. Use for an existing Diddly project, MCP setup, upload limits, review feedback or a live version update.
+license: MIT
 ---
 
 # From a tested game to a private draft

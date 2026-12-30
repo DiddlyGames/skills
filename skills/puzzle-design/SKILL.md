@@ -1,6 +1,7 @@
 ---
 name: puzzle-design
 description: Design or review a logic puzzle, route puzzle, or puzzle-game level. Clarify the rules, build an intended deduction, check for alternate solutions and unintended shortcuts, and write hints that preserve the discovery.
+license: MIT
 ---
 
 # Design a puzzle around a deduction

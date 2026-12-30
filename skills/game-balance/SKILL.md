@@ -1,6 +1,7 @@
 ---
 name: game-balance
 description: Tune a game's difficulty, abilities, rewards, upgrade prices or counterplay. Use when one strategy dominates, a level feels unfair, players hoard resources or progression stalls. Works for tiny arcade games, tabletop rules and longer campaigns.
+license: MIT
 ---
 
 # Game balance

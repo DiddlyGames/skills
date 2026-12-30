@@ -1,6 +1,7 @@
 ---
 name: play-motivation
 description: Find a reason to replay a game or explore a toy when its rules work but players stop after one attempt. Design a small experiment in curiosity, skill, construction or self-directed play before adding progression rewards.
+license: MIT
 ---
 
 # Find what the player wants to try next
