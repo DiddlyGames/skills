@@ -22,17 +22,17 @@ Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. 
 
 | Client | Add the server | If sign-in is needed |
 | --- | --- | --- |
-| Claude Code | `claude mcp add --transport http diddly https://diddly.com/mcp` | Open `/mcp` and select Diddly |
-| Codex | `codex mcp add diddly --url https://diddly.com/mcp` | Run `codex mcp login diddly` |
-| Antigravity CLI | `agy mcp add --type http diddly https://diddly.com/mcp` | Open `/mcp`, select diddly and authenticate |
-| Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use `/mcp auth diddly` |
+| Claude Code | `claude mcp add --transport http diddly https://diddly.com/mcp` | Open `/mcp` and select Diddly. If sign-in repeats after a restart, check your credential store with `claude doctor` |
+| Codex | `codex mcp add diddly --url https://diddly.com/mcp --oauth-client-registration dcr` | Run `codex mcp login diddly --oauth-client-registration dcr`. Older versions may require omitting that flag |
+| Antigravity CLI | `agy mcp add --type http diddly https://diddly.com/mcp` | Sign in to Antigravity, open `/mcp`, select diddly and authenticate |
+| Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use a project you trust. Sign in to Gemini CLI and run `/mcp auth diddly` |
 
-If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
+Check the connection by calling `get_creator_guide` from a fresh session. An enabled server entry alone does not demonstrate access. For setup only, stop after this read. If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
 
 ## Upload only the authorized version
 
 1. Recheck the exact game ID, account, release files and any open draft. An upload to an existing game can replace a draft. Confirm the intended replacement when unclear.
-2. Prefer the connected server’s `start_upload` tool for a one-game grant. Identify the actual game-making model and client. Use the installed kit to upload the approved folder. A creator token configured privately by the user is an alternative. Keep credentials in a protected process environment, out of displayed commands, transcripts, logs and files.
-3. Give the creator the private status URL and actual state. A static check runs at upload. If it fails, fix the reported rule before another upload. After a timeout inspect submission status before retrying. A grant cannot be reused for another submission.
+2. Prefer the connected server’s `start_upload` tool for a one-game grant. Pass the game ID, actual folder, model and client. Verify the returned command names the intended folder before running it. Use the installed kit to upload the approved folder. A creator token configured privately by the user is an alternative. Keep credentials in a protected process environment, out of displayed commands, transcripts, logs and files.
+3. Give the creator the private status URL and actual state. A static check runs at upload. If it fails, fix the reported rule before another upload. A conflict about a release belonging to another game can mean the exact build is already registered. Verify the game ID and the source. Do not upload an unchanged kit example as a new game. After a timeout inspect submission status before retrying. A grant cannot be reused for another submission.
 4. Only the signed-in creator can play and submit their draft. The service checks gameplay and content after submission. Human review is the normal creator path. Follow the returned next step, including any request for changes. Do not promise a release time.
 5. Verify publication before presenting a public game link. Use the returned share code. An existing live game can still show its old version while an update waits.
