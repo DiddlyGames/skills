@@ -1,6 +1,6 @@
 ---
 name: diddly-game-creator
-description: Build, port, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading, local QA and showing a first preview.
+description: Build, port, preview, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading, local QA and showing a first preview.
 license: MIT
 ---
 
@@ -29,7 +29,7 @@ npm init -y
 npm install --ignore-scripts ./diddly-kit.tgz
 ```
 
-Check that the installed `diddly-kit` version matches `kit.package_version` and its local binaries match the archive. Install Chromium if missing using the kit's Playwright version. With a standard npm layout the command is `node ./node_modules/playwright/cli.js install chromium`. Resolve the equivalent local paths in other layouts.
+Check that the installed `diddly-kit` version matches `kit.package_version` and its local binaries match the archive. Preview uses the creator’s browser. For automated QA, install Chromium if missing using the kit's Playwright version. With a standard npm layout the command is `node ./node_modules/playwright/cli.js install chromium`. Resolve the equivalent local paths in other layouts.
 
 ## Build one complete loop
 
@@ -38,6 +38,22 @@ Check that the installed `diddly-kit` version matches `kit.package_version` and 
 3. Show the goal, one input and the result in the demo using the actual rules. Make the title readable on the first frame and avoid duplicating the SDK title. Keep demo progress out of saves. The start tap belongs to the host.
 4. Make a mistake recoverable or easy to understand. Let the autopilot use ordinary controls. Use the [mode and input guide](references/play.md) for puzzles, turns, full games and save upgrades.
 5. Use [asset and performance checks](references/media.md) for loading, 3D, audio and slower phones. Keep the content suitable for all ages and check the [content rules](https://diddly.com/content). Only use material cleared for this project.
+
+## Offer a playable preview
+
+After the first playable build and each change to gameplay or controls, offer to play it locally without waiting to be asked. Do this before any account or upload steps. For a preview-only request, start here with the existing build. Keep the current game ID and runtime.
+
+From the project with the verified kit, give one command. Substitute the actual release folder containing `game.js` and `spec.json`, quoting paths with spaces. Rebuild generated files first.
+
+```sh
+npx --no-install diddly-preview ./my-game
+```
+
+- **On the creator’s computer**, if you can keep a background process running, start the verified local binary with `--no-open`. Confirm the game starts and responds to an input. Give a clickable **Play locally** link using the printed URL and a one-line control tip. Keep it running while they play. Reuse it for edits and stop it when finished. Otherwise give the command, which opens the default browser where available.
+- **On a remote or headless machine**, give the command for the creator’s own copy of the project. Never share an unreachable loopback link, expose a tunnel or upload to make a preview. Say which checks you could run.
+- **With an older kit**, check that `kit.bins` and the verified local install include `diddly-preview` before using it. If missing, offer a compatible [kit update](#set-up-the-project) or use the project’s documented preview. Never fetch a similarly named executable from a registry.
+
+Keep the terminal running. **Restart** replays the loaded build. **Reload changes** or a browser refresh picks up edits. Saves live only on that page and are separate for each build. Ctrl+C in the terminal stops the server. The link works on that computer only. A preview is separate from QA and publication.
 
 ## Verify
 
@@ -48,7 +64,7 @@ node ./node_modules/diddly-kit/bin/diddly-qa.js ./my-game
 Check the result and warnings. Record the release and runtime. Fix issues and repeat after changes.
 
 - **Show the first look.** When generated, open `./my-game/qa/sheet.png`. It shows the card, the attract demo and any other captured frames. Inspect the first prompt, play and ending where visible. For machine-readable results and a separate image folder, add `--json --shots ./qa-shots` to the command. Use a dedicated folder because QA replaces earlier frames. Check both `pass` and `qa.pass`, then open `./qa-shots/sheet.png` if generated.
-- **Try the controls.** QA runs headlessly. For interactive play, use the project’s documented local preview if available. Verify the current game opens and accepts input before sharing the exact command or local URL. If there’s no preview, show the QA images, flag the missing playtest and offer to set up a local preview. Never treat screenshots as proof of hands-on play.
+- **Try the controls.** Record the input and visible result in the playable preview. If you only have screenshots, label them as stills and flag the missing playtest.
 
 In a playable build, play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
 
