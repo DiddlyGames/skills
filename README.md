@@ -6,7 +6,11 @@ Make a phone-friendly browser game with a coding agent. Start from an idea, brin
 
 ## Get started
 
-Already have an agent? [Open a game prompt](https://diddly.com/create#prompt-section) or [bring an existing project](https://diddly.com/create#adapt). Pick Codex, Claude Code, Cursor / Grok Build, Grok Bot, VS Code or Antigravity. Check the folder and the prompt before sending. Grok Bot needs an empty message box and accepts a single line of up to 1,000 characters. For Grok on the web, choose “Copy & open Grok” and paste. For Gemini CLI, copy the prompt into your terminal chat.
+Already have an agent? [Start a game](https://diddly.com/create#prompt-section) or [bring an existing project](https://diddly.com/create#adapt). Choose your app if it appears, or copy the prompt into a new chat. Review the folder and prompt before sending.
+
+- **Codex, Claude Code, Cursor / Grok Build, VS Code and Antigravity** can open drafts from an app button. Your browser may ask for permission to open the app.
+- **Grok Bot** needs you to sign in, choose a primary Bot and start with an empty message box. A linked draft fits on one line of up to 1,000 characters.
+- **[Grok on the web](https://grok.com/)** needs a paste after copying. For **Gemini CLI**, paste the prompt into a new terminal chat.
 
 The prompt works without installing these skills. To add the guides to your project, run this with the [Skills CLI](https://skills.sh/docs/cli). Pick your agent when prompted.
 
@@ -14,7 +18,7 @@ The prompt works without installing these skills. To add the guides to your proj
 npx skills add DiddlyGames/skills -p --skill game-hosting diddly-game-creator diddly-publish
 ```
 
-To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI. Grok Bot and Grok web have their own [connector setup](https://diddly.com/create#access).
+To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI. Grok Bot and Grok web use [connectors](skills/diddly-publish/SKILL.md) for uploads. A local project install does not add skills to those chats.
 
 Missing skills in Grok Build? Run `grok inspect` in the project folder and look for `game-hosting`. Grok skips project skills in untrusted folders. Only trust a project after reviewing its contents. Start a fresh session after changing trust.
 
@@ -75,6 +79,8 @@ If Grok asks for confirmation, check the source is [DiddlyGames/skills](https://
 git clone https://github.com/DiddlyGames/skills.git diddly-skills
 gemini extensions install ./diddly-skills
 ```
+
+Gemini may ask you to trust the folder separately from approving the extension. Check the files and the folder path first.
 
 **Antigravity CLI** — install from a local checkout.
 

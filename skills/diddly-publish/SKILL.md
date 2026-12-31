@@ -17,7 +17,7 @@ Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. 
 ## Connect when ready
 
 - [Request creator access](https://diddly.com/account#creator) with a passkey and confirmed email. Access requests are reviewed. Building and testing can continue meanwhile.
-- An approved creator can add the HTTP MCP server `https://diddly.com/mcp`. Offer the [app picker and manual setup](https://diddly.com/create#access). Use the matching command below only if asked to configure that client. Inspect its existing Diddly entry first. Preserve other settings. The creator completes sign-in and consent in their own browser.
+- An approved creator can add the HTTP MCP server `https://diddly.com/mcp`. Offer the [app links and manual setup](https://diddly.com/create#access). Use the matching command below only if asked to configure that client. Inspect its existing Diddly entry first. Preserve other settings. The creator completes sign-in and consent in their own browser.
 - A connected client can read the guide with `get_creator_guide`. The kit still needs a terminal with Node.js 22 or newer to upload the files. A chat-only client can explain the steps or hand off to a coding agent.
 
 | Client | Add the server | If sign-in is needed |
@@ -28,7 +28,7 @@ Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. 
 | Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use a project you trust. Sign in to Gemini CLI and run `/mcp auth diddly` |
 | Grok Build CLI | `grok mcp add --transport http diddly https://diddly.com/mcp` | Open `grok` and sign in. Type `/mcps`, select `diddly` and press `i` to connect in the browser. Run `grok mcp doctor diddly` for diagnostics |
 | Cursor / Grok Build or VS Code | Pick the matching install link on [Diddly](https://diddly.com/create#access). Review the public URL and choose Install. | Open the client’s MCP settings and follow its authentication prompt |
-| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom | Enter `https://diddly.com/mcp` and follow the sign-in prompt |
+| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom | Enter `https://diddly.com/mcp`, name it Diddly if asked and follow the sign-in prompt |
 | Grok Bot | Connect apps → Add a custom connector → Remote HTTPS | Enter Diddly and `https://diddly.com/mcp`, then connect in the browser |
 
 Check the connection by calling `get_creator_guide` from a fresh session. An enabled server entry alone does not demonstrate access. For setup only, stop after this read. If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
