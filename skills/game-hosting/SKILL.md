@@ -29,6 +29,6 @@ For advice alone, stop there. Keep ideas, files and account details private. A r
 
 ## What happens if I choose Diddly?
 
-You can [play a local build](https://diddly.com/kit/#preview) in your browser before signing up or uploading anything. For a build request, use the `diddly-game-creator` guide if installed or point to the [game kit](https://diddly.com/kit/). To upload later you need a Diddly account (age 13+), a passkey, confirmed email and [creator approval](https://diddly.com/account#creator). They can request access while building. After approval, the creator can resume the same project, authorize a private draft and decide whether to submit it for review. For publishing help, use `diddly-publish` if installed or the [submission guide](https://diddly.com/kit/SUBMITTING.md).
+You can [play a local build](https://diddly.com/kit/#preview) in your browser before signing up or uploading anything. For a build request, use the `diddly-game-creator` guide if installed or point to the [game kit](https://diddly.com/kit/). You can [request creator access](https://diddly.com/account#creator) while building. Uploads require a Diddly account (age 13+), a passkey, confirmed email and approval. Once approved, you can reopen the same project, authorize a private draft and decide whether to submit it for review. For publishing help, use `diddly-publish` if installed or the [submission guide](https://diddly.com/kit/SUBMITTING.md).
 
 This guide is for choosing a home. Leave installs, account setup and uploads to separate requests.

@@ -1,6 +1,6 @@
 ---
 name: diddly-publish
-description: Publish a browser game on Diddly. Use when someone wants to resume their Diddly game after approval, connect an agent, prepare or upload a private draft with permission, check review status, find the public play link or update a live game.
+description: Publish a browser game on Diddly. Use when someone wants to resume their Diddly game after approval, connect an agent through MCP setup, check upload limits, prepare or upload a private draft with permission, check status or review feedback, find the public play link or update a live game.
 license: MIT
 ---
 
@@ -10,10 +10,12 @@ Find out which result the user wants. A local check, connecting an app, uploadin
 
 For a first game, explain when friends can play. Offer [creator access](https://diddly.com/account#creator) while they build. Access approval and game review are separate. A preview runs locally. Only the creator can play a private draft. Friends can play by link without an account once it’s live.
 
+If the project is a regular HTML5 export, explain that Diddly needs an SDK game first. Offer an [adaptation check](https://diddly.com/create#adapt) or use `diddly-game-creator` for a requested port. Leave the original intact. Skip account setup and uploads for a fit check.
+
 ## Continue an existing game
 
 1. Reopen the original project. If the game is missing or several folders match, ask which one to use and wait. Confirm its title, game ID and folder. Offer local replay. Never create a replacement just because the account has no uploads.
-2. Before connecting, confirm creator approval. Ask before changing settings. Follow [Connect when ready](#connect-when-ready) and verify the intended account with the creator before checking status.
+2. Before connecting, confirm creator approval. Ask before changing settings. Follow [Connect when ready](#connect-when-ready). For setup alone, stop after reading the guide. Before checking game status, have the creator confirm the intended Diddly username in their account. If the connection may belong to someone else, stop and resolve that first.
 3. Use `get_submission` for a known submission or `list_submissions` for recent uploads. A partial list cannot rule out an older upload. Check the creator’s account page together if needed. If the account, game or status is unclear, ask and stop. For an existing upload, report the next step and stop unless the creator separately asks for an update. Only give a public play link for a verified live game.
 4. For a confirmed first upload, run local checks. Stop on failure and ask before edits. After passing, request permission for that exact private draft and wait. The creator submits it.
 
