@@ -24,7 +24,7 @@ For a standard npm layout, run `node ./node_modules/diddly-kit/bin/diddly-qa.js 
 
 | Client | Add the server | If sign-in is needed |
 | --- | --- | --- |
-| Claude Code | `claude mcp add --transport http diddly https://diddly.com/mcp` | Open `/mcp` and select Diddly. If sign-in repeats after a restart, check your credential store with `claude doctor` |
+| Claude Code | `claude mcp add --transport http --client-id https://claude.ai/oauth/claude-code-client-metadata diddly https://diddly.com/mcp` | Run `claude mcp login diddly` or select Diddly in `/mcp`. If sign-in repeats after a restart, check your credential store with `claude doctor` |
 | Codex | `codex mcp add diddly --url https://diddly.com/mcp --oauth-client-registration dcr` | Run `codex mcp login diddly --oauth-client-registration dcr`. Older versions may require omitting that flag |
 | Antigravity CLI | `agy mcp add --type http diddly https://diddly.com/mcp` | Sign in to Antigravity, open `/mcp`, select diddly and authenticate |
 | Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use a project you trust. Sign in to Gemini CLI and run `/mcp auth diddly` |
