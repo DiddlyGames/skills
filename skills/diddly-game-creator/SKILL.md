@@ -16,15 +16,20 @@ Build and test the first round without an account or MCP connection. If the user
 
 ## Set up the project
 
-Read the [live manifest](https://diddly.com/kit/index.json), [SDK contract](https://diddly.com/kit/CONTRACT.md) and [agent playbook](https://diddly.com/kit/AGENT.md). Use the newest supported runtime for a new game. Verify Node.js 22 or newer. In a new project directory install the kit if needed. Keep the release in a separate subfolder such as my-game.
+Read the [live manifest](https://diddly.com/kit/index.json), [SDK contract](https://diddly.com/kit/CONTRACT.md) and [agent playbook](https://diddly.com/kit/AGENT.md). Use the newest supported runtime for a new game. Verify Node.js 22 or newer. Keep the release in a separate subfolder such as my-game.
+
+Use the project's package manager and a verified local kit. For a fresh install, respect the user's download and installation permissions. Work in an empty folder without creator credentials.
+
+1. Download the [file list](https://diddly.com/kit/files.json) and [kit archive](https://diddly.com/kit/diddly-kit.tgz) from Diddly. Check the SHA-256 of the raw file list against `files.sha256` in the manifest. Then check the archive against the `sha256` for path `diddly-kit.tgz` in that list. These checks confirm the files match what Diddly published together. They do not independently authenticate the publisher.
+2. Stop on a mismatch. A release may have changed during download. Fetch a consistent set before continuing. Do not substitute a package of the same name from a registry.
+3. In a new npm project, install from that local archive. Skip initialization in an existing project.
 
 ```sh
 npm init -y
-npm install https://diddly.com/kit/diddly-kit.tgz
-npx playwright install chromium
+npm install --ignore-scripts ./diddly-kit.tgz
 ```
 
-For an existing project use its package manager and skip initialization. Check the installed kit and QA versions against the manifest before diagnosing version-specific failures.
+Check that the installed `diddly-kit` version matches `kit.package_version` and its local binaries match the archive. Install Chromium if missing using the kit's Playwright version. With a standard npm layout the command is `node ./node_modules/playwright/cli.js install chromium`. Resolve the equivalent local paths in other layouts.
 
 ## Build one complete loop
 
@@ -37,10 +42,10 @@ For an existing project use its package manager and skip initialization. Check t
 ## Verify
 
 ```sh
-npx diddly-qa ./my-game
+node ./node_modules/diddly-kit/bin/diddly-qa.js ./my-game
 ```
 
-Check the command result and warnings. Inspect the first prompt, play and ending. For machine-readable evidence run `npx diddly-qa ./my-game --json --shots ./qa-shots` and check both the top-level pass and the QA result. Record release and runtime. Fix issues and repeat after changes.
+Check the command result and warnings. Inspect the first prompt, play and ending. For machine-readable evidence add `--json --shots ./qa-shots` to that command and check both the top-level pass and the QA result. Record release and runtime. Fix issues and repeat after changes.
 
 Play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
 

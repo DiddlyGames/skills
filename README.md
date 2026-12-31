@@ -28,7 +28,7 @@ Start a fresh chat in the project and try this prompt.
 
 > Make a Diddly game where I hold to charge a jump between drifting boats. Show me the landing spot. Give me a fast retry, run local QA and tell me how to play. Keep it local.
 
-You can build without a Diddly account. Local QA needs Node.js 22 or newer, the kit and Chromium. Installation adds guidance only. It does not connect an account, start a server or upload a project.
+You can build without a Diddly account. Local QA needs Node.js 22 or newer, the kit and Chromium. Installing these guides leaves your account, app connections and game files alone. You can [check the kit against Diddly’s published files](skills/diddly-game-creator/SKILL.md#set-up-the-project) before running it.
 
 ## Pick a skill
 
@@ -95,7 +95,7 @@ agy plugin install ./diddly-skills
 
 [Diddly](https://diddly.com/create) is for short games people can play in a browser feed, rate and share by link. Games run with the Diddly SDK and must work without network access. For an unchanged HTML export, use a static host or a portal that accepts your build. Ask for a local fit check if you are considering a port.
 
-When you want to upload, [request creator access](https://diddly.com/account#creator). You need a passkey, a confirmed email and approval. Follow [the connection guide](skills/diddly-publish/SKILL.md) to authorize your agent in your browser. Uploading needs a terminal with the kit. Keep credentials out of chat. Play your private draft and decide whether to submit it for review.
+When you want to upload, [request creator access](https://diddly.com/account#creator). You need a passkey, a confirmed email and approval. Follow [the connection guide](skills/diddly-publish/SKILL.md) to authorize your agent in your browser. Uploading needs a terminal with the kit. A one-game upload grant can appear in agent history. If your app cannot keep it private, [finish in your own terminal](https://diddly.com/kit/SUBMITTING.md). Keep credentials out of chat. Play your private draft and decide whether to submit it for review.
 
 ## License
 
