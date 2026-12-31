@@ -33,6 +33,8 @@ For a standard npm layout, run `node ./node_modules/diddly-kit/bin/diddly-qa.js 
 | Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom. Enter `https://diddly.com/mcp` and name it Diddly if asked. | Follow the sign-in prompt |
 | Grok Bot desktop | Connect apps → Add a custom connector. Name it Diddly, select Remote HTTPS and enter `https://diddly.com/mcp`. | Connect in the browser |
 
+If an older Claude Code entry fails immediately after browser approval, it may be missing Claude’s public client ID. With the creator’s permission, replace only the failing entry in the same scope using the command above. Leave working connections alone. Older Claude Code versions can sign in from `/mcp`.
+
 Check the connection by calling `get_creator_guide` from a fresh session. An enabled server entry alone does not demonstrate access. For setup only, stop after this read. If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
 
 ## Upload only the authorized version
