@@ -1,6 +1,6 @@
 ---
 name: diddly-game-creator
-description: Build, port, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading and local QA.
+description: Build, port, debug or update a playable game for Diddly with GT.game, the JavaScript SDK and diddly-kit. Use when Diddly is the intended target. Covers touch controls, saves, full-screen play, asset loading, local QA and showing a first preview.
 license: MIT
 ---
 
@@ -45,8 +45,15 @@ Check that the installed `diddly-kit` version matches `kit.package_version` and 
 node ./node_modules/diddly-kit/bin/diddly-qa.js ./my-game
 ```
 
-Check the command result and warnings. Inspect the first prompt, play and ending. For machine-readable evidence add `--json --shots ./qa-shots` to that command and check both the top-level pass and the QA result. Record release and runtime. Fix issues and repeat after changes.
+Check the result and warnings. Record the release and runtime. Fix issues and repeat after changes.
 
-Play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
+- **Show the first look.** When generated, open `./my-game/qa/sheet.png`. It shows the card, the demo and any captured frames. For machine-readable results and a separate image folder, add `--json --shots ./qa-shots` to the command. Use a dedicated folder because QA replaces earlier frames. Check both `pass` and `qa.pass`, then look for `./qa-shots/sheet.png`.
+- **Try the controls.** QA runs headlessly. For interactive play, use the project’s documented local preview if available. Verify the current game opens and accepts input before sharing the exact command or local URL. If there’s no preview, show the QA images, flag the missing playtest and offer to set up a local preview. Never treat screenshots as proof of hands-on play.
 
-Return the playable location or launch instructions, what changed, QA evidence and any gaps. Stop before uploading unless the user requests it. For an authorized upload follow the [submission guide](https://diddly.com/kit/SUBMITTING.md). Only the signed-in creator can submit a private draft.
+In a playable build, play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
+
+Report what changed, how to try it, QA evidence and any missing checks. Stop here for a build request.
+
+## When the creator is ready
+
+For a connection or private draft request, use the installed `diddly-publish` guide or the [submission guide](https://diddly.com/kit/SUBMITTING.md). Connecting an agent is separate from authorizing an upload. Only the signed-in creator can submit a private draft for review.
