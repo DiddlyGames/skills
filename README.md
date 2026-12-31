@@ -8,7 +8,7 @@ Make a phone-friendly browser game with a coding agent. Start from an idea, brin
 
 Already have an agent? [Start a game](https://diddly.com/create#prompt-section) or [bring an existing project](https://diddly.com/create#adapt). Choose your app if it appears, or copy the prompt into a new chat. Review the folder and prompt before sending.
 
-- **Codex, Claude Code, Cursor / Grok Build, VS Code and Antigravity** can open drafts from an app button. Your browser may ask for permission to open the app.
+- **Codex, Claude Code, Cursor / Grok Build, VS Code and Antigravity** may ask your permission to open. If the draft doesn’t appear in your app, copy the prompt instead.
 - **Grok Bot** needs you to sign in, choose a primary Bot and start with an empty message box. A linked draft fits on one line of up to 1,000 characters.
 - **[Grok on the web](https://grok.com/)** needs a paste after copying. For **Gemini CLI**, paste the prompt into a new terminal chat.
 
@@ -18,7 +18,9 @@ The prompt works without installing these skills. To add the guides to your proj
 npx skills add DiddlyGames/skills -p --skill game-hosting diddly-game-creator diddly-publish
 ```
 
-To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI. Grok Bot and Grok web use [connectors](skills/diddly-publish/SKILL.md) for uploads. A local project install does not add skills to those chats.
+To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI.
+
+Grok Bot and Grok web can reach Diddly through [connectors](skills/diddly-publish/SKILL.md). Installing skills in a local project does not add them to those chats. Uploading files still requires a terminal with Node.js 22 or newer.
 
 Missing skills in Grok Build? Run `grok inspect` in the project folder and look for `game-hosting`. Grok skips project skills in untrusted folders. Only trust a project after reviewing its contents. Start a fresh session after changing trust.
 
