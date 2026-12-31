@@ -2,7 +2,7 @@
 
 Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. Existing HTML5 games need to be adapted to the Diddly SDK. The design skills work with any engine.
 
-[Compare game hosting](skills/game-hosting/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
+[Compare game hosting](skills/game-hosting/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
 
 [Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
 
@@ -52,7 +52,7 @@ Already made your game? Open its original folder in your coding app and ask the 
 
 ## Pick a skill
 
-Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for all ten.
+Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for all eleven.
 
 | Skill | Try asking |
 | --- | --- |
@@ -60,6 +60,7 @@ Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names a
 | [diddly-game-creator](skills/diddly-game-creator/SKILL.md) | Port this game to touch controls in a separate folder. Keep my original playable. |
 | [diddly-publish](skills/diddly-publish/SKILL.md) | I got creator access. How do I publish the browser game I already made? |
 | [game-design](skills/game-design/SKILL.md) | Make my delivery game interesting with one choice and two outcomes. |
+| [game-audio](skills/game-audio/SKILL.md) | Add a voice-over, a looping score and distinct hit sounds. Which cues can we make locally? |
 | [game-feel](skills/game-feel/SKILL.md) | Find out why my boat slides past the dock after I let go. |
 | [game-playtesting](skills/game-playtesting/SKILL.md) | How can I tell whether new players understand the first move? |
 | [game-balance](skills/game-balance/SKILL.md) | Why does everyone choose the same upgrade? Show the tradeoff with numbers. |
