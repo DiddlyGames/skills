@@ -27,9 +27,9 @@ Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. 
 | Antigravity CLI | `agy mcp add --type http diddly https://diddly.com/mcp` | Sign in to Antigravity, open `/mcp`, select diddly and authenticate |
 | Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use a project you trust. Sign in to Gemini CLI and run `/mcp auth diddly` |
 | Grok Build CLI | `grok mcp add --transport http diddly https://diddly.com/mcp` | Open `grok` and sign in. Type `/mcps`, select `diddly` and press `i` to connect in the browser. Run `grok mcp doctor diddly` for diagnostics |
-| Cursor / Grok Build or VS Code | Pick the matching install link on [Diddly](https://diddly.com/create#access). Review the public URL and choose Install. | Open the client’s MCP settings and follow its authentication prompt |
-| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom | Enter `https://diddly.com/mcp`, name it Diddly if asked and follow the sign-in prompt |
-| Grok Bot | Connect apps → Add a custom connector → Remote HTTPS | Enter Diddly and `https://diddly.com/mcp`, then connect in the browser |
+| Cursor / Grok Build or VS Code | On [Diddly](https://diddly.com/create#access), use the Cursor link for the Grok Build editor or the VS Code link for VS Code. Verify `https://diddly.com/mcp` and choose Install. | Open the client’s MCP settings and follow its authentication prompt |
+| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom. Enter `https://diddly.com/mcp` and name it Diddly if asked. | Follow the sign-in prompt |
+| Grok Bot desktop | Connect apps → Add a custom connector. Name it Diddly, select Remote HTTPS and enter `https://diddly.com/mcp`. | Connect in the browser |
 
 Check the connection by calling `get_creator_guide` from a fresh session. An enabled server entry alone does not demonstrate access. For setup only, stop after this read. If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
 
