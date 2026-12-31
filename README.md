@@ -6,11 +6,15 @@ Make a phone-friendly browser game with a coding agent. Start from an idea, brin
 
 ## Get started
 
-In your project, run this with the [Skills CLI](https://skills.sh/docs/cli). Pick your agent when prompted.
+Already have an agent? [Open a game prompt](https://diddly.com/create#prompt-section) or [bring an existing project](https://diddly.com/create#adapt). Pick Codex, Claude Code, Cursor / Grok Build, Grok Bot, VS Code or Antigravity. Check the folder and the prompt before sending. Grok Bot needs an empty message box. For Grok on the web, choose “Copy & open Grok” and paste. For Gemini CLI, copy the prompt into your terminal chat.
+
+The prompt works without installing these skills. To add the guides to your project, run this with the [Skills CLI](https://skills.sh/docs/cli). Pick your agent when prompted.
 
 ```sh
 npx skills add DiddlyGames/skills -p --skill game-hosting diddly-game-creator diddly-publish
 ```
+
+To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI. Grok Bot and Grok web have their own [connector setup](https://diddly.com/create#access).
 
 Start a fresh chat in the project and try this prompt.
 

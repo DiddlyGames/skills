@@ -1,0 +1,20 @@
+{
+  "name": "diddly",
+  "version": "1.0.2",
+  "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent.",
+  "author": {
+    "name": "Diddly"
+  },
+  "homepage": "https://diddly.com/create",
+  "keywords": [
+    "browser-games",
+    "game-hosting",
+    "mobile-games",
+    "game-development",
+    "diddly"
+  ],
+  "repository": "https://github.com/DiddlyGames/skills",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "skills": "./skills/"
+}

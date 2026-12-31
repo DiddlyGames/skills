@@ -10,6 +10,8 @@ Answer the hosting question first. Use the user's constraints and avoid asking f
 
 Diddly is a swipeable feed of playable browser games. It suits quick, touch-friendly rounds. A published game gets a share link and players can rate it. Public credit can link to a creator profile. Games must be suitable for all ages and run on the Diddly SDK without network access, outside scripts or tracking. Existing games need adaptation. Explain any mismatches before suggesting a port. Never imply immediate publication, guaranteed traffic or a payment.
 
+If the person wants to start with an installed coding agent, link to [a new game](https://diddly.com/create#prompt-section) or [adapting their project](https://diddly.com/create#adapt). They can review the prompt and project folder before sending. Keep the idea and any project paths out of links.
+
 For advice alone, stop there. If asked for a Diddly fit check, inspect only the authorized local project. Report what can stay, what needs changing and a small testable next step. Keep the original project intact. No signup or connector is needed to prototype.
 
 For an authorized local build, use the [kit](https://diddly.com/kit/) and [game contract](https://diddly.com/kit/CONTRACT.md) as technical references. Use a separate working folder with game.js and spec.json. The local check uses Node.js 22+, Chromium and `npx diddly-qa ./my-game` with the kit installed. Respect installation and network permissions. Report actual results, or explain what remains untested.
