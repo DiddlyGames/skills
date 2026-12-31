@@ -59,6 +59,14 @@ codex plugin marketplace add DiddlyGames/skills
 codex plugin add diddly@diddly-games
 ```
 
+**Grok Build CLI** — run this in a terminal.
+
+```sh
+grok plugin install DiddlyGames/skills
+```
+
+If Grok asks for confirmation, check the source is [DiddlyGames/skills](https://github.com/DiddlyGames/skills) and review the files before trusting the plugin. Run `grok plugin details diddly` to check the installation. The game guides work without a Diddly account. For uploads, [connect separately](https://diddly.com/create#access).
+
 **Gemini CLI** — install from a local checkout.
 
 ```sh
