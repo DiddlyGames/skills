@@ -8,6 +8,10 @@ license: MIT
 
 Build and test the first round without an account or MCP connection. If the user is choosing a host, explain the SDK adaptation and review requirements before writing a port.
 
+If the creator wants a link for friends, explain the timeline before building. They can [request creator access](https://diddly.com/account#creator) while they work. A preview runs on their computer and a private draft is for their account only. Sharing follows submission, review and publication. Keep building while they wait.
+
+If they’re back after approval, reopen the same project. For publishing, follow `diddly-publish` or the [submission guide](https://diddly.com/kit/SUBMITTING.md). Never replace a local game because the account shows no uploads.
+
 ## Choose the target
 
 - **Existing game.** Find the ID, source, build, runtime pin, saves and tests. Preserve a playable baseline. Edit the source and regenerate outputs. Preserve the game ID for an update and avoid migrating the runtime unless needed.

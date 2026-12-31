@@ -1,6 +1,8 @@
 # Diddly game skills
 
-Make a phone-friendly browser game with a coding agent. Start from an idea, bring an existing project, or work on a single problem like sluggish steering. The design skills work with any engine. The Diddly guides take you from local play to a private draft.
+Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. Existing HTML5 games need to be adapted to the Diddly SDK. The design skills work with any engine.
+
+[Compare game hosting](skills/game-hosting/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
 
 [Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
 
@@ -40,6 +42,14 @@ npx --offline --no-install diddly-preview ./my-game
 
 The game opens in your browser. If it doesn’t, follow the link in your terminal on the same computer. Choose **Restart** to try again or **Reload changes** after an edit. Press Ctrl+C in the terminal to stop. Nothing gets uploaded.
 
+## When can friends play?
+
+You can [request creator access](https://diddly.com/account#creator) while you build. We review the request and email you. After approval, your agent can upload a private draft with your permission. Only you can play it. Choose **Submit for review** when you’re ready. Once the game is live, share the public play link.
+
+Already made your game? Open its original folder in your coding app and ask the agent to [continue your game](skills/diddly-publish/SKILL.md#continue-an-existing-game).
+
+> Continue my existing Diddly game. Show me which game and folder you found and offer local play. Check with me before connecting or uploading anything. I’ll submit it myself.
+
 ## Pick a skill
 
 Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for all ten.
@@ -48,7 +58,7 @@ Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names a
 | --- | --- |
 | [game-hosting](skills/game-hosting/SKILL.md) | Where can I share a tiny browser game and get feedback from players? |
 | [diddly-game-creator](skills/diddly-game-creator/SKILL.md) | Port this game to touch controls in a separate folder. Keep my original playable. |
-| [diddly-publish](skills/diddly-publish/SKILL.md) | What do I need for a private draft? Check my release folder first. |
+| [diddly-publish](skills/diddly-publish/SKILL.md) | I got creator access. How do I publish the browser game I already made? |
 | [game-design](skills/game-design/SKILL.md) | Make my delivery game interesting with one choice and two outcomes. |
 | [game-feel](skills/game-feel/SKILL.md) | Find out why my boat slides past the dock after I let go. |
 | [game-playtesting](skills/game-playtesting/SKILL.md) | How can I tell whether new players understand the first move? |
