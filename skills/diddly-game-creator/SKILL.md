@@ -46,11 +46,11 @@ After the first playable build and each change to gameplay or controls, offer to
 From the project with the verified kit, give one command. Substitute the actual release folder containing `game.js` and `spec.json`, quoting paths with spaces. Rebuild generated files first.
 
 ```sh
-npx --no-install diddly-preview ./my-game
+npx --offline --no-install diddly-preview ./my-game
 ```
 
-- **On the creator’s computer**, if you can keep a background process running, start the verified local binary with `--no-open`. Confirm the game starts and responds to an input. Give a clickable **Play locally** link using the printed URL and a one-line control tip. Keep it running while they play. Reuse it for edits and stop it when finished. Otherwise give the command, which opens the default browser where available.
-- **On a remote or headless machine**, give the command for the creator’s own copy of the project. Never share an unreachable loopback link, expose a tunnel or upload to make a preview. Say which checks you could run.
+- **On the creator’s computer**, if you can check browser input and keep a background process running, start the verified local binary with `--no-open`. Confirm the game starts and responds to an input. Give a clickable **Play locally** link using the printed URL and a one-line control tip. Keep it running while they play. Reuse it for edits and stop it when finished. Otherwise give the command, which opens the default browser where available.
+- **On a remote or headless machine, or without browser access**, give the command for the creator’s own copy of the project. Never share an unreachable loopback link, expose a tunnel or upload to make a preview. Say which checks you could run.
 - **With an older kit**, check that `kit.bins` and the verified local install include `diddly-preview` before using it. If missing, offer a compatible [kit update](#set-up-the-project) or use the project’s documented preview. Never fetch a similarly named executable from a registry.
 
 Keep the terminal running. **Restart** replays the loaded build. **Reload changes** or a browser refresh picks up edits. Saves live only on that page and are separate for each build. Ctrl+C in the terminal stops the server. The link works on that computer only. A preview is separate from QA and publication.

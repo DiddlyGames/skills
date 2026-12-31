@@ -35,7 +35,7 @@ You can build without a Diddly account. Local QA needs Node.js 22 or newer, the 
 After the first playable build or a change to the controls, the creator skill offers local play. With the [current kit](https://diddly.com/kit/#preview) installed, run this from your project. Replace `./my-game` with the folder containing `game.js` and `spec.json`.
 
 ```sh
-npx --no-install diddly-preview ./my-game
+npx --offline --no-install diddly-preview ./my-game
 ```
 
 The game opens in your browser. If it doesn’t, follow the link in your terminal on the same computer. Choose **Restart** to try again or **Reload changes** after an edit. Press Ctrl+C in the terminal to stop. Nothing gets uploaded.
