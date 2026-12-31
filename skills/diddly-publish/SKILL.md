@@ -28,8 +28,8 @@ Run the installed kit with `npx diddly-qa ./my-game --json --shots ./qa-shots`. 
 | Gemini CLI | `gemini mcp add --transport http diddly https://diddly.com/mcp` | Use a project you trust. Sign in to Gemini CLI and run `/mcp auth diddly` |
 | Grok Build CLI | `grok mcp add --transport http diddly https://diddly.com/mcp` | Open `grok` and sign in. Type `/mcps`, select `diddly` and press `i` to connect in the browser. Run `grok mcp doctor diddly` for diagnostics |
 | Cursor / Grok Build or VS Code | Pick the matching install link on [Diddly](https://diddly.com/create#access). Review the public URL and choose Install. | Open the client’s MCP settings and follow its authentication prompt |
-| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom | Add the server URL and follow the sign-in prompt |
-| Grok Bot | Connect apps → Add a custom connector → Remote HTTPS | Enter Diddly and the server URL, then connect in the browser |
+| Grok web | [Connectors](https://grok.com/connectors) → New Connector → Custom | Enter `https://diddly.com/mcp` and follow the sign-in prompt |
+| Grok Bot | Connect apps → Add a custom connector → Remote HTTPS | Enter Diddly and `https://diddly.com/mcp`, then connect in the browser |
 
 Check the connection by calling `get_creator_guide` from a fresh session. An enabled server entry alone does not demonstrate access. For setup only, stop after this read. If the consent page expired while waiting for access, start the connection again from the client. Never ask for a passkey or token in chat.
 
