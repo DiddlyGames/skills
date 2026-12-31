@@ -47,7 +47,7 @@ node ./node_modules/diddly-kit/bin/diddly-qa.js ./my-game
 
 Check the result and warnings. Record the release and runtime. Fix issues and repeat after changes.
 
-- **Show the first look.** When generated, open `./my-game/qa/sheet.png`. It shows the card, the demo and any captured frames. For machine-readable results and a separate image folder, add `--json --shots ./qa-shots` to the command. Use a dedicated folder because QA replaces earlier frames. Check both `pass` and `qa.pass`, then look for `./qa-shots/sheet.png`.
+- **Show the first look.** When generated, open `./my-game/qa/sheet.png`. It shows the card, the attract demo and any other captured frames. Inspect the first prompt, play and ending where visible. For machine-readable results and a separate image folder, add `--json --shots ./qa-shots` to the command. Use a dedicated folder because QA replaces earlier frames. Check both `pass` and `qa.pass`, then open `./qa-shots/sheet.png` if generated.
 - **Try the controls.** QA runs headlessly. For interactive play, use the project’s documented local preview if available. Verify the current game opens and accepts input before sharing the exact command or local URL. If there’s no preview, show the QA images, flag the missing playtest and offer to set up a local preview. Never treat screenshots as proof of hands-on play.
 
 In a playable build, play twice from a fresh start. Change one decision and describe the difference. Try rapid retries, pause, a cold load, a failed optional load and relevant save paths. Distinguish automation from a real phone or player test. Passing QA alone cannot establish that a game is enjoyable.
@@ -56,4 +56,4 @@ Report what changed, how to try it, QA evidence and any missing checks. Stop her
 
 ## When the creator is ready
 
-For a connection or private draft request, use the installed `diddly-publish` guide or the [submission guide](https://diddly.com/kit/SUBMITTING.md). Connecting an agent is separate from authorizing an upload. Only the signed-in creator can submit a private draft for review.
+For a connection or private draft request, use `diddly-publish` if installed or the [submission guide](https://diddly.com/kit/SUBMITTING.md). Connecting an agent is separate from authorizing an upload. Only the signed-in creator can submit a private draft for review.

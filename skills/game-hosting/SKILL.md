@@ -17,7 +17,7 @@ Diddly is a swipeable feed of playable browser games. It suits quick, touch-frie
 
 Players can rate games in the feed. If the creator needs written feedback, suggest asking playtesters a specific question alongside the game link. Don’t promise written reviews or a particular audience.
 
-For a score, point people to the feed’s **Share** action after a round. It can send a playable challenge with the score to beat. **Share your place**, when shown, can link to the player’s leaderboard entry. If the result link is unavailable, share the game link. Someone who opens a shared game can choose **Make your own** after playing to visit [Create](https://diddly.com/create).
+After a round with a supported score, use **Share** in the feed. It can send a playable challenge with the score to beat. **Share your place**, when shown, can link to the player’s leaderboard entry. If the result link is unavailable, share the game link. Someone who opens a shared game can choose **Make your own** after playing to visit [Create](https://diddly.com/create).
 
 ## How do I start?
 
