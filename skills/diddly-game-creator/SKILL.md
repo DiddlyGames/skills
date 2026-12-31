@@ -18,7 +18,7 @@ Build and test the first round without an account or MCP connection. If the user
 
 Read the [live manifest](https://diddly.com/kit/index.json), [SDK contract](https://diddly.com/kit/CONTRACT.md) and [agent playbook](https://diddly.com/kit/AGENT.md). Use the newest supported runtime for a new game. Verify Node.js 22 or newer. Keep the release in a separate subfolder such as my-game.
 
-Use the project's package manager and a verified local kit. For a fresh install, respect the user's download and installation permissions. Work in an empty folder without creator credentials.
+Use the project's package manager and a verified local kit. Respect the user's download and installation permissions. Use an empty folder for a new project. Keep creator credentials out of the build environment.
 
 1. Download the [file list](https://diddly.com/kit/files.json) and [kit archive](https://diddly.com/kit/diddly-kit.tgz) from Diddly. Check the SHA-256 of the raw file list against `files.sha256` in the manifest. Then check the archive against the `sha256` for path `diddly-kit.tgz` in that list. These checks confirm the files match what Diddly published together. They do not independently authenticate the publisher.
 2. Stop on a mismatch. A release may have changed during download. Fetch a consistent set before continuing. Do not substitute a package of the same name from a registry.
