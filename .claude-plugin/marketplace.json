@@ -6,9 +6,9 @@
   "plugins": [
     {
       "name": "diddly",
-      "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent.",
+      "description": "Make and playtest a browser game with your coding agent. Compare HTML5 game hosting, preview locally and learn how to publish on Diddly.",
       "source": "./"
     }
   ],
-  "description": "Build, tune and playtest browser games. Check hosting options and prepare Diddly drafts with your coding agent."
+  "description": "Make and playtest a browser game with your coding agent. Compare HTML5 game hosting, preview locally and learn how to publish on Diddly."
 }

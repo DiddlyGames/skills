@@ -4,7 +4,7 @@
   "groupings": [
     {
       "title": "Start with Diddly",
-      "description": "Choose a home for your browser game, build or adapt it with a coding agent, then upload a private draft when you're ready.",
+      "description": "Compare hosting, make or adapt a game with your agent, preview locally and publish a browser game on Diddly.",
       "skills": [
         "game-hosting",
         "diddly-game-creator",

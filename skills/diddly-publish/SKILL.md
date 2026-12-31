@@ -1,12 +1,21 @@
 ---
 name: diddly-publish
-description: Prepare a Diddly release, connect a creator’s coding agent, upload an authorized private draft or check a submission. Use for an existing Diddly project, MCP setup, upload limits, review feedback or a live version update.
+description: Publish a browser game on Diddly. Use when someone wants to resume their Diddly game after approval, connect an agent, prepare or upload a private draft with permission, check review status, find the public play link or update a live game.
 license: MIT
 ---
 
-# From a tested game to a private draft
+# Publish a browser game on Diddly
 
 Find out which result the user wants. A local check, connecting an app, uploading a draft and choosing to submit it are separate actions. Stop at the requested stage. For advice, give directions without changing the user's app, reading credentials or requesting an upload.
+
+For a first game, explain when friends can play. Offer [creator access](https://diddly.com/account#creator) while they build. Access approval and game review are separate. A preview runs locally. Only the creator can play a private draft. Friends can play by link without an account once it’s live.
+
+## Continue an existing game
+
+1. Reopen the original project. If the game is missing or several folders match, ask which one to use and wait. Confirm its title, game ID and folder. Offer local replay. Never create a replacement just because the account has no uploads.
+2. Before connecting, confirm creator approval. Ask before changing settings. Follow [Connect when ready](#connect-when-ready) and verify the intended account with the creator before checking status.
+3. Use `get_submission` for a known submission or `list_submissions` for recent uploads. A partial list cannot rule out an older upload. Check the creator’s account page together if needed. If the account, game or status is unclear, ask and stop. For an existing upload, report the next step and stop unless the creator separately asks for an update. Only give a public play link for a verified live game.
+4. For a confirmed first upload, run local checks. Stop on failure and ask before edits. After passing, request permission for that exact private draft and wait. The creator submits it.
 
 ## Prepare without an account
 
@@ -44,6 +53,6 @@ Check the connection by calling `get_creator_guide` from a fresh session. An ena
 1. Recheck the exact game ID, account, release files and any open draft. An upload to an existing game can replace a draft. Confirm the intended replacement when unclear.
 2. Explain that Diddly’s `start_upload` tool returns a one-game grant in its response. A client may show or retain that response in the conversation. Only use this path when the creator has authorized this draft and the client can protect the response and pass the grant privately to the local uploader. Otherwise stop before requesting it and give the creator the [terminal guide](https://diddly.com/kit/SUBMITTING.md) (section 2) to finish privately. Never ask them to paste a secret.
 3. For a protected upload, use the correct game ID, relative game folder, model and client. Check the destination is `https://diddly.com` and the folder matches the reviewed release. Do not run the returned commands verbatim. Use the verified local uploader (`node ./node_modules/diddly-kit/bin/diddly-submit.js` in a standard npm project). A client with private environment injection can supply `DIDDLY_TOKEN` to that process alone. Keep the grant out of displayed commands, chat, logs and files.
-4. Give the creator the private status URL and actual state. A static check runs at upload. If it fails, fix the reported rule before another upload. A conflict about a release belonging to another game can mean the exact build is already registered. Verify the game ID and the source. Do not upload an unchanged kit example as a new game. After a timeout inspect submission status before retrying. A grant cannot be reused for another submission.
+4. Give only the creator the private status URL and actual state. A static check runs at upload. If it fails, fix the reported rule before another upload. A conflict about a release belonging to another game can mean the exact build is already registered. Verify the game ID and the source. Do not upload an unchanged kit example as a new game. If an upload times out, check status and report what you know. Stop if the result is uncertain. Never retry an uncertain upload. A grant cannot be reused for another submission.
 5. Only the signed-in creator can play and submit their draft. The service checks gameplay and content after submission. Human review is the normal creator path. Follow the returned next step, including any request for changes. Do not promise a release time.
-6. Verify publication before presenting a public game link. Use the returned share code. An existing live game can still show its old version while an update waits.
+6. Verify publication before presenting a public game link. Use `https://diddly.com/g/<share>` with the returned share code. A share code alone does not establish publication. Keep private draft addresses out of messages to friends. An existing live game can still show its old version while an update waits.
