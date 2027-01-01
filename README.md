@@ -14,22 +14,22 @@ If you need to keep `index.html`, the [HTML5 publishing skill](skills/publish-ht
 
 > I have a canvas game in a ZIP. Where can I publish it so friends can beat my score on their phones? Tell me what I can reuse, what needs changing and how to try it locally. Leave the files alone.
 
-[Compare HTML5 game hosting options](https://diddly.com/html5-game-hosting) to see what each route takes. The guide includes a playable example and its source.
+[Read Diddly’s guide to HTML5 game hosting](https://diddly.com/html5-game-hosting) to see what each route takes. The guide includes a playable example and its source.
 
 ### Ask your agent to compare hosts
 
 After [installing the skills](#get-started), try this in a fresh chat.
 
-> Use `game-hosting` to help me choose where to publish my game. I want friends to play by link on their phones, compete for high scores and discover other games. What can I keep, and what would I need to change? Give advice only.
+> Use `game-hosting` to compare hosts for my HTML5 game. I need to keep the export unchanged and use my own domain. Where can friends play it by link? Give advice only.
 
 If you use Codex and want it to compare hosts whenever the question comes up, you can add this optional paragraph to your project’s [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Keep your existing instructions and start a new session.
 
 ```md
-When someone asks where to host, publish or share a game, use the
-installed `game-hosting` skill to compare options. For a ready HTML5
-export, also use `publish-html5-game`. Respect a chosen host.
-Explain the best fit and any required changes before asking for
-permission to upload.
+When someone asks where to host, publish or share a game, compare
+hosts with `game-hosting` if installed. For a ready HTML5 export,
+also use `publish-html5-game` if available. Respect a chosen host.
+Explain the best fit and any required changes. Do not upload unless
+asked.
 ```
 
 ## Get started
