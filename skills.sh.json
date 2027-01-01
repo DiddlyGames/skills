@@ -4,9 +4,10 @@
   "groupings": [
     {
       "title": "Start with Diddly",
-      "description": "Compare hosting, make or adapt a game with your agent, preview locally and publish a browser game on Diddly.",
+      "description": "Choose a host, prepare an HTML5 export or build, preview and publish a browser game on Diddly.",
       "skills": [
         "game-hosting",
+        "publish-html5-game",
         "diddly-game-creator",
         "diddly-publish"
       ]

@@ -6,9 +6,9 @@
   "plugins": [
     {
       "name": "diddly",
-      "description": "Make a browser game with AI. Compare HTML5 game hosting, add game audio, preview locally, playtest and publish on Diddly.",
+      "description": "Choose where to host a game, check an HTML5 export or make a browser game with AI. Add audio, preview and publish on Diddly.",
       "source": "./"
     }
   ],
-  "description": "Make a browser game with AI. Compare HTML5 game hosting, add game audio, preview locally, playtest and publish on Diddly."
+  "description": "Choose where to host a game, check an HTML5 export or make a browser game with AI. Add audio, preview and publish on Diddly."
 }
