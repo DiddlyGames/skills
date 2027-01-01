@@ -1,6 +1,6 @@
 ---
 name: publish-html5-game
-description: Prepare an existing HTML5 game for publishing. Use for a browser game export, index.html or ZIP that needs a host, a mobile play link, a packaging fix or a Diddly port assessment. For general hosting advice use game-hosting. For an existing Diddly build use diddly-publish.
+description: Prepare an existing HTML5 game for publishing. Use to check a browser game export, package index.html and assets for a host, diagnose a broken ZIP or assess a Diddly port. For general hosting advice use game-hosting. For an existing Diddly build use diddly-publish.
 license: MIT
 ---
 
@@ -20,7 +20,8 @@ For a requested project check, inspect only the chosen release folder or archive
 
 1. **Check what ships.** List the intended public files. Leave out private source, configuration, credentials and unused assets. For an itch.io ZIP, package the contents of the built folder with `index.html` at the top. Include any required data, audio, worker and WebAssembly files. Inspect the final archive listing.
 2. **Reproduce the URL shape.** When authorized, serve just the export locally on loopback. Test at a subpath like `/games/kite/`. An image at `/art/star.png` resolves at the site root. With a normal page base, `./art/star.png` resolves under `/games/kite/`. Check filename case, nested levels and late loads. Prefer fixing the build’s base path over patching generated bundles.
-3. **Play like a guest.** Test a cold start, first tap, audio after interaction, a complete round, retry and reload. Check touch controls in a phone viewport and the host’s actual embed when available. Record missing files or blocked features and separate emulation from device tests.
+3. **Check engine requirements.** For a [threaded Godot export](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html), verify the host supports the cross-origin isolation required by `SharedArrayBuffer`. If it does not, check whether a single-threaded build is an option.
+4. **Play like a guest.** Test a cold start, first tap, audio after interaction, a complete round, retry and reload. Check touch controls in a phone viewport and the host’s actual embed when available. Record missing files or blocked features and separate emulation from device tests.
 
 ## If the creator wants Diddly
 

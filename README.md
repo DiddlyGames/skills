@@ -1,6 +1,6 @@
 # Diddly game skills for hosting and publishing browser games
 
-Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. Existing HTML5 games need to be adapted to the Diddly SDK. The design skills work with any engine.
+Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. To publish an existing HTML5 game on Diddly, adapt it to the Diddly SDK. The design skills work with any engine.
 
 [Compare game hosting](skills/game-hosting/SKILL.md) · [Publish an HTML5 game](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
 
