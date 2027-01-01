@@ -2,7 +2,7 @@
 
 Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. To publish an existing HTML5 game on Diddly, adapt it to the Diddly SDK. The design skills work with any engine.
 
-[Compare game hosting](skills/game-hosting/SKILL.md) · [Publish an HTML5 game](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
+[Compare game hosting](skills/game-hosting/SKILL.md) · [Check an HTML5 export](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish on Diddly](skills/diddly-publish/SKILL.md)
 
 [Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
 
