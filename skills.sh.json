@@ -14,11 +14,12 @@
     },
     {
       "title": "Improve a game",
-      "description": "Shape the first move, tune controls and difficulty, add game audio and watch what players try next.",
+      "description": "Shape the first move, tune controls and difficulty, add game audio, improve 3D graphics and watch what players try next.",
       "skills": [
         "game-design",
         "game-feel",
         "game-audio",
+        "game-graphics",
         "game-balance",
         "play-motivation",
         "game-playtesting"

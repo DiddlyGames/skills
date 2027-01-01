@@ -2,7 +2,7 @@
 
 Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. To publish an existing HTML5 game on Diddly, adapt it to the Diddly SDK. The design skills work with any engine.
 
-[Compare game hosting](skills/game-hosting/SKILL.md) · [Check an HTML5 export](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish on Diddly](skills/diddly-publish/SKILL.md)
+[Compare game hosting](skills/game-hosting/SKILL.md) · [Check an HTML5 export](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Improve 3D graphics](skills/game-graphics/SKILL.md) · [Publish on Diddly](skills/diddly-publish/SKILL.md)
 
 [Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
 
@@ -88,6 +88,7 @@ Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names a
 | [diddly-publish](skills/diddly-publish/SKILL.md) | I got creator access. How do I publish the browser game I already made? |
 | [game-design](skills/game-design/SKILL.md) | Make my delivery game interesting with one choice and two outcomes. |
 | [game-audio](skills/game-audio/SKILL.md) | Add a voice-over, a looping score and distinct hit sounds. Which cues can we make locally? |
+| [game-graphics](skills/game-graphics/SKILL.md) | My 3D robot looks like plastic and floats. Pick the three fixes that matter most. |
 | [game-feel](skills/game-feel/SKILL.md) | Find out why my boat slides past the dock after I let go. |
 | [game-playtesting](skills/game-playtesting/SKILL.md) | How can I tell whether new players understand the first move? |
 | [game-balance](skills/game-balance/SKILL.md) | Why does everyone choose the same upgrade? Show the tradeoff with numbers. |

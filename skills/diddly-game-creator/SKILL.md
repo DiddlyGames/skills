@@ -41,7 +41,7 @@ Check that the installed `diddly-kit` version matches `kit.package_version` and 
 2. Call `GT.game` once in `game.js`. Implement setup, update, draw and autopilot per the contract. Use seeded `GT.rand()` and simulation time. Keep drawing free of state changes. Avoid network, DOM, external imports, browser storage and wall-clock timers.
 3. Show the goal, one input and the result in the demo using the actual rules. Make the title readable on the first frame and avoid duplicating the SDK title. Keep demo progress out of saves. The start tap belongs to the host.
 4. Make a mistake recoverable or easy to understand. Let the autopilot use ordinary controls. Use the [mode and input guide](references/play.md) for puzzles, turns, full games and save upgrades.
-5. Use [asset and performance checks](references/media.md) for loading, 3D, audio and slower phones. For voice-over, music or sound effects, use `game-audio` when available or read the [audio guide](https://github.com/DiddlyGames/skills/blob/main/skills/game-audio/SKILL.md). Keep the content suitable for all ages and check the [content rules](https://diddly.com/content). Only use material cleared for this project.
+5. Use [asset and performance checks](references/media.md) for loading, 3D, audio and slower phones. For voice-over, music or sound effects, use `game-audio` when available or read the [audio guide](https://github.com/DiddlyGames/skills/blob/main/skills/game-audio/SKILL.md). If a 3D scene looks flat or fake, use `game-graphics` when available or read the [3D graphics guide](https://diddly.com/kit/GRAPHICS.md). Keep the content suitable for all ages and check the [content rules](https://diddly.com/content). Only use material cleared for this project.
 
 ## Offer a playable preview
 
