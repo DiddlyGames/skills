@@ -78,6 +78,6 @@ Read the [3D graphics guide](https://diddly.com/kit/GRAPHICS.md) in the creator 
 
 - The SDK loads core three.js only. There is no `EffectComposer`, `RoundedBoxGeometry`, `DecalGeometry` or HDR file loader. Use `GT.three({ hdr })` for tone mapping and bloom, and `view.environment` for HDRI-style lighting.
 - Tone mapping defaults to AgX. Ask for ACES with `hdr: { toneMapping: 'aces' }`. It can’t change once the view is made.
-- Don’t depend on shadow maps. They can be too heavy for a phone, and the SDK may turn them off. Bake contact shadows and occlusion while loading, or use a soft blob under things that move.
+- Don’t depend on shadow maps. They don’t run safely on every device, and the SDK may turn them off. Bake contact shadows and occlusion while loading, or use a soft blob under things that move.
 - Stay under about 100 draw calls. Put repeated things in one `InstancedMesh`. Keep extra full-screen passes to one at most.
 - Offer `diddly-preview` after each visible change, then run `diddly-qa` separately. Neither needs an account. Stop before uploading unless the creator approves that draft.
