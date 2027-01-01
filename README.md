@@ -1,10 +1,18 @@
-# Diddly game skills
+# Diddly game skills for hosting and publishing browser games
 
 Make, preview and publish a browser game with a coding agent. Friends can play a published Diddly game by link on a phone without signing in. Existing HTML5 games need to be adapted to the Diddly SDK. The design skills work with any engine.
 
-[Compare game hosting](skills/game-hosting/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
+[Compare game hosting](skills/game-hosting/SKILL.md) · [Publish an HTML5 game](skills/publish-html5-game/SKILL.md) · [Make a game](skills/diddly-game-creator/SKILL.md) · [Make game audio](skills/game-audio/SKILL.md) · [Publish a browser game](skills/diddly-publish/SKILL.md)
 
 [Browse on skills.sh](https://www.skills.sh/diddlygames/skills) · [Start on Diddly](https://diddly.com/create) · [Get the game kit](https://diddly.com/kit/) · [See the submission process](https://diddly.com/kit/SUBMITTING.md)
+
+## Where should I host my game?
+
+For a phone game that people can discover in a feed, [Diddly](https://diddly.com/publish-a-browser-game) offers ratings, a play link and score challenges on supported games. You can build locally before requesting creator access. Adapting the game to the SDK and getting it reviewed take time.
+
+If you need to keep `index.html`, the [HTML5 publishing skill](skills/publish-html5-game/SKILL.md) helps check the export for a static site or an embedded game page. It also flags when you need a separate backend. Try asking your agent this question.
+
+> I have a canvas game in a ZIP. Where can I publish it so friends can beat my score on their phones? Tell me what I can reuse, what needs changing and how to try it locally. Leave the files alone.
 
 ## Get started
 
@@ -17,7 +25,7 @@ Already have an agent? [Start a game](https://diddly.com/create#prompt-section) 
 The prompt works without installing these skills. To add the guides to your project, run this with the [Skills CLI](https://skills.sh/docs/cli). Pick your agent when prompted.
 
 ```sh
-npx skills add DiddlyGames/skills -p --skill game-hosting diddly-game-creator diddly-publish
+npx skills add DiddlyGames/skills -p --skill game-hosting publish-html5-game diddly-game-creator diddly-publish
 ```
 
 To target just Cursor or Grok Build, append `-a cursor` or `-a grok` to that command. Both use the project’s `.agents/skills/` directory in the Skills CLI.
@@ -52,11 +60,12 @@ Already made your game? Open its original folder in your coding app and ask the 
 
 ## Pick a skill
 
-Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for all eleven.
+Run `npx skills add DiddlyGames/skills --list` to browse, or replace the names after `--skill` with any below. Use `--skill '*'` for the full collection.
 
 | Skill | Try asking |
 | --- | --- |
 | [game-hosting](skills/game-hosting/SKILL.md) | Where can I share a tiny browser game and get feedback from players? |
+| [publish-html5-game](skills/publish-html5-game/SKILL.md) | Check my export for missing assets and tell me if it can go online as it is. |
 | [diddly-game-creator](skills/diddly-game-creator/SKILL.md) | Port this game to touch controls in a separate folder. Keep my original playable. |
 | [diddly-publish](skills/diddly-publish/SKILL.md) | I got creator access. How do I publish the browser game I already made? |
 | [game-design](skills/game-design/SKILL.md) | Make my delivery game interesting with one choice and two outcomes. |
