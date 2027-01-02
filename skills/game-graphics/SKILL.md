@@ -1,6 +1,6 @@
 ---
 name: game-graphics
-description: Make a 3D game look better by choosing the right graphics techniques, or write the prompt that asks for them. Covers PBR materials, surface imperfections, normal maps, weathering, edge wear, decals, HDRI lighting, contact shadows, ambient occlusion, bounce light, rim lighting, subsurface scattering, volumetric light, micro-bevels, panel seams, silhouette detail, procedural clutter, ACES tone mapping, depth fog, bloom and depth of field. Use when a 3D scene looks flat, fake, like plastic, empty or unfinished, when objects seem to float, or when someone asks for realistic or cinematic graphics. Works with any engine and includes Diddly SDK guidance.
+description: Make a 3D game look better by choosing the right graphics techniques, or write the prompt that asks for them. Covers PBR materials, surface imperfections, normal maps, weathering, edge wear, decals, HDRI lighting, contact shadows, ambient occlusion, bounce light, rim lighting, subsurface scattering, volumetric light, micro-bevels, panel seams, silhouette detail, procedural clutter, ACES tone mapping, depth fog, bloom, depth of field and anti-aliasing. Use when a 3D scene looks flat, fake, like plastic, empty or unfinished, when objects seem to float, when edges look jagged or flicker, or when someone asks for realistic or cinematic graphics. Works with any engine and includes Diddly SDK guidance.
 license: MIT
 ---
 
@@ -28,6 +28,7 @@ Write two lines: the place and its light, and what the hero is made of and how o
 | feels empty or brand new | procedural clutter | weathering |
 | has no air | depth fog | volumetric light, subtle bloom |
 | has dead-looking leaves, wax or skin | subsurface scattering | |
+| has jagged edges, or sparkles as the camera moves | anti-aliasing | mipmaps, weaker normal maps, thicker lines |
 
 ## When to use each, and when not to
 
@@ -54,13 +55,14 @@ Write two lines: the place and its light, and what the hero is made of and how o
 | Depth fog | long views and the edge of the world | players must spot far things |
 | Subtle bloom | lamps, eyes, sparks | nothing gives off light |
 | Depth of field | titles, wins, slow close-ups | players need to look around. It also costs the most |
+| Anti-aliasing | stair-stepped outlines, and wires, seams or glints that flicker in motion | the look is pixel art, or the frame rate is already short |
 
 ## Add one at a time
 
 1. Go in order: light, grounding, materials, shape, camera. A better material in bad light still looks bad.
 2. Add one technique behind a switch. Take the same frame without and with it, at play size.
 3. Keep it if the difference shows and the player, the danger and the goal still read at a glance. Otherwise remove it.
-4. Check motion too. Fine normal maps shimmer, thin seams crawl, and shafts can hide a hazard.
+4. Check motion too. Fine normal maps shimmer, thin seams crawl, and shafts can hide a hazard. For jagged or flickering edges, go in this order and stop when it holds still: the engine’s own multisampling, then mipmaps and nothing thinner than a pixel, then blending each frame with the ones before. That last step smears anything that moves by itself unless its movement is followed too.
 5. Measure on the weakest device you can reach. Bake what stands still. Say which devices you didn't test.
 
 For example, a warehouse robot looks like orange plastic and seems to hover. Give it a warm low panel and a tall cool strip to reflect, then a soft dark patch under each foot. Look again. If the edges are still razor sharp, bevel the body by 3 percent. Stop there if it reads. Leave the seams for when the close-up needs them.
@@ -78,6 +80,7 @@ Read the [3D graphics guide](https://diddly.com/kit/GRAPHICS.md) in the creator 
 
 - The SDK loads core three.js only. There is no `EffectComposer`, `RoundedBoxGeometry`, `DecalGeometry` or HDR file loader. Use `GT.three({ hdr })` for tone mapping and bloom, and `view.environment` for HDRI-style lighting.
 - Tone mapping defaults to AgX. Ask for ACES with `hdr: { toneMapping: 'aces' }`. It can’t change once the view is made.
+- The SDK smooths outlines by itself on screens below 2× density. Force it with `GT.three({ antialias: true })` only if steps still show, because it takes a lot of a phone’s memory. It does nothing for a render target of your own, so give that its own `samples`. Look Lab’s `smoothEdges` shows how to steady what still flickers.
 - Don’t depend on shadow maps. They don’t run safely on every device, and the SDK may turn them off. Bake contact shadows and occlusion while loading, or use a soft blob under things that move.
 - Stay under about 100 draw calls. Put repeated things in one `InstancedMesh`. Keep extra full-screen passes to one at most.
 - Offer `diddly-preview` after each visible change, then run `diddly-qa` separately. Neither needs an account. Stop before uploading unless the creator approves that draft.
